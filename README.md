@@ -12,6 +12,7 @@ A curated list of awesome papers and resources on **Humanoid Manipulation**.
 
 ## News
 
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 * **`2025/12/10`** We release the repo "[Awesome-Humanoid-Manipulation](https://github.com/MinhaoXiong/Awesome-Humanoid-Manipulation)", collecting recent papers on humanoid manipulation! Contributions are welcome!
 
 ## Overview
